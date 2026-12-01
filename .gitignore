@@ -1,0 +1,18 @@
+# Installers and large binaries (upload these via GitHub Releases instead)
+*.exe
+*.msi
+*.zip
+*.7z
+*.rar
+
+# Local databases and vector indexes
+*.db
+*.sqlite
+*.sqlite3
+*.faiss
+*.pkl
+
+# Environment and OS junk files
+.env
+Thumbs.db
+.DS_Store
